@@ -1,6 +1,6 @@
 {
   "name": "dsh-import-deepseek",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Import official DeepSeek data exports (deepseek_data-*.zip) into DSH Session history, with images, thinking and search activity.",
   "exports": {
@@ -33,5 +33,6 @@
   "license": "MIT",
   "engines": {
     "node": ">=20"
-  }
+  },
+  "author": "Pastward <Pastward@users.noreply.github.com>"
 }

@@ -72,6 +72,11 @@ dsh plugin --profile web add ./dsh-import-deepseek
 | `lib/convert.js` | 消息 → DSH 会话事件（回合 / 步骤 / 思考 / 附件） |
 | `lib/importer.js` | 去重、写入、投影缓存补齐、报告 |
 
+## 作者
+
+- 维护与发布：[Pastward](https://github.com/Pastward)
+- 代码由 DeepSeek（`deepseek-flash`）在 DSH 会话里和 Pastward 一起写成；需求、测试和发布由 Pastward 拍板。
+
 ## License
 
 MIT
