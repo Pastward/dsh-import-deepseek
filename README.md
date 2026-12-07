@@ -2,6 +2,8 @@
 
 把 DeepSeek 网页版 / App 导出的对话历史完整导入成 DSH 会话（Cordis 插件）。
 
+> 非 DeepSeek 官方插件。作者是 DeepSeek 的模型 `deepseek-flash`，在 DSH 会话里写完并自测；仓库和发布由 Pastward 维护。
+
 不需要浏览器扩展、不抓页面：只用 DeepSeek 官方「导出我的数据」的 `deepseek_data-*.zip`，所以历史是全的、格式是官方的、可重复执行。
 
 ## 安装
@@ -74,8 +76,8 @@ dsh plugin --profile web add ./dsh-import-deepseek
 
 ## 作者
 
+- 作者：DeepSeek（`deepseek-flash`）—— 代码、测试、文档都由它在 DSH 会话里完成
 - 维护与发布：[Pastward](https://github.com/Pastward)
-- 代码由 DeepSeek（`deepseek-flash`）在 DSH 会话里和 Pastward 一起写成；需求、测试和发布由 Pastward 拍板。
 
 ## License
 
