@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 历史导入",
+    "description": "把 DeepSeek 网页 / App 导出的对话历史完整导入为 DSH 会话。"
+  }
+}

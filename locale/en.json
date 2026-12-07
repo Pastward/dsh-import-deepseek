@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek history import",
+    "description": "Import conversations from an official DeepSeek data export into DSH Session history."
+  }
+}

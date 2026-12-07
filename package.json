@@ -1,0 +1,37 @@
+{
+  "name": "dsh-import-deepseek",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Import official DeepSeek data exports (deepseek_data-*.zip) into DSH Session history, with images, thinking and search activity.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "import",
+    "history",
+    "session"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
