@@ -6,8 +6,15 @@
 
 ## 安装
 
+npm 包还没发布，现在用下面两种方式之一：
+
 ```bash
-dsh plugin --profile web add dsh-import-deepseek
+# 1) 下载 release 里的 tgz，然后本地安装
+dsh plugin --profile web add ./dsh-import-deepseek-1.0.0.tgz
+
+# 2) 或者克隆本仓库后按路径安装
+git clone https://github.com/Pastward/dsh-import-deepseek.git
+dsh plugin --profile web add ./dsh-import-deepseek
 ```
 
 装完重启 harness 生效。插件清单里会出现「DeepSeek 历史导入」。
